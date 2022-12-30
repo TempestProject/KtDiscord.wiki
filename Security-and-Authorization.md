@@ -1,7 +1,7 @@
-You must validate the request each time you receive an interaction. DiscordKt provides a helper function to do this:
+You must validate the request each time you receive an interaction. KtDiscord provides a helper function to do this:
 
 ```kotlin
-DiscordKtClient().validateRequest(
+KtDiscordClient().validateRequest(
     timestamp,
     body,
     publicKey
