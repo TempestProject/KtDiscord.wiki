@@ -1,1 +1,1 @@
-Welcome to the DiscordKt wiki!
+Welcome to the KtDiscord wiki!
