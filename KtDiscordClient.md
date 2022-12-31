@@ -1,7 +1,5 @@
 The `KtDiscordClient` class is the main class of KtDiscord. This class contains all of the functions provided by KtDiscord.
 
-**The `KtDiscordClient` class (currently) only exists on Kotlin/JVM.**
-
 # Initialising
 
 The `KtDiscordClient` class requires the following parameters:
