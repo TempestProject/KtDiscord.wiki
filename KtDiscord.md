@@ -1,8 +1,8 @@
-The `KtDiscordClient` class is the main class of KtDiscord. This class contains all of the functions provided by KtDiscord.
+The `KtDiscord` class is the main class of KtDiscord. This class contains all of the functions provided by KtDiscord.
 
 # Initialising
 
-The `KtDiscordClient` class requires the following parameters:
+The `KtDiscord` class requires the following parameters:
 * `applicationId`: The Discord Application ID
 * `botToken`: The Discord Bot Token
 * `publicKey`: The Discord Application public key
@@ -12,7 +12,7 @@ The `KtDiscordClient` class requires the following parameters:
 You must validate the request each time you receive an interaction. KtDiscord provides a helper function to do this:
 
 ```kotlin
-KtDiscordClient(applicationId, botToken, publicKey).validateRequest(
+KtDiscord(applicationId, botToken).Interaction(publicKey).validateRequest(
     timestamp,
     body,
     signature
